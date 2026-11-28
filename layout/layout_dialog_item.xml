@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="@dimen/sp_24" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_10" android:text="@string/dialogtitle" />
+        <TextView android:textSize="@dimen/sp_20" android:textColor="@color/white" android:id="@id/battery_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:layout_marginTop="@dimen/dp_20" />
+        <Button android:textSize="@dimen/sp_20" android:textColor="@color/white" android:layout_gravity="right" android:id="@id/dialog_ok" android:background="@drawable/btn_bg" android:layout_width="@dimen/dp_140" android:layout_height="@dimen/dp_60" android:layout_marginTop="@dimen/dp_25" android:layout_marginRight="@dimen/dp_10" android:text="@string/ok" />
+    </LinearLayout>
+</RelativeLayout>

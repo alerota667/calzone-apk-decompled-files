@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:background="#fff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/hdmi" android:layout_width="258.0dp" android:layout_height="428.0dp" android:layout_centerVertical="true">
+        <ImageButton android:id="@id/hdmiin" android:background="@null" android:layout_width="183.0dp" android:layout_height="286.0dp" android:layout_marginLeft="37.0dp" android:layout_marginTop="37.0dp" android:src="@drawable/icon_signal_hdmi_bg" />
+        <TextView android:textSize="27.0dp" android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="37.0dp" android:layout_marginTop="40.0dp" android:text="@string/hdmiin" android:layout_below="@id/hdmiin" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/av" android:layout_width="258.0dp" android:layout_height="428.0dp" android:layout_marginLeft="40.0dp" android:layout_toRightOf="@id/hdmi" android:layout_centerVertical="true">
+        <ImageButton android:id="@id/avin" android:background="@null" android:layout_width="183.0dp" android:layout_height="286.0dp" android:layout_marginLeft="37.0dp" android:layout_marginTop="37.0dp" android:src="@drawable/icon_signal_av_bg" />
+        <TextView android:textSize="27.0dp" android:textColor="@android:color/black" android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="37.0dp" android:layout_marginTop="40.0dp" android:text="@string/avin" android:layout_below="@id/avin" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

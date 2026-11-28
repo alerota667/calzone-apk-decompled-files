@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:layout_centerHorizontal="true">
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/white" android:id="@id/language_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/language" />
+        <RelativeLayout android:id="@id/language_layout" android:background="@drawable/icon_guide_input_bg" android:layout_width="@dimen/dp_500" android:layout_height="@dimen/dp_70" android:layout_marginTop="@dimen/dp_20" android:layout_below="@id/language_title" style="@style/focusable">
+            <TextView android:textSize="24.0sp" android:textColor="@android:color/white" android:gravity="center_vertical" android:id="@id/language_tv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_40" android:layout_marginRight="@dimen/dp_100" android:singleLine="true" />
+        </RelativeLayout>
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/white" android:id="@id/input_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:text="@string/input" android:layout_below="@id/language_layout" />
+        <RelativeLayout android:id="@id/input_layout" android:background="@drawable/icon_guide_input_bg" android:layout_width="@dimen/dp_500" android:layout_height="@dimen/dp_70" android:layout_marginTop="@dimen/dp_20" android:layout_below="@id/input_title" style="@style/focusable">
+            <TextView android:textSize="24.0sp" android:textColor="@android:color/white" android:gravity="center_vertical" android:id="@id/input_tv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_40" android:layout_marginRight="@dimen/dp_100" android:singleLine="true" />
+        </RelativeLayout>
+        <TextView android:textSize="30.0sp" android:textColor="@android:color/white" android:id="@id/timezone_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:text="@string/timezone" android:layout_below="@id/input_layout" />
+        <RelativeLayout android:id="@id/timezone_layout" android:background="@drawable/icon_guide_input_bg" android:layout_width="@dimen/dp_500" android:layout_height="@dimen/dp_70" android:layout_marginTop="@dimen/dp_20" android:layout_below="@id/timezone_title" style="@style/focusable">
+            <TextView android:textSize="24.0sp" android:textColor="@android:color/white" android:gravity="center_vertical" android:id="@id/timezone_tv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_40" android:layout_marginRight="@dimen/dp_100" android:singleLine="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_50" android:layout_alignParentBottom="true">
+        <Button android:textSize="24.0sp" android:textColor="@color/text_clours_selector" android:id="@id/guidesuccess_btn" android:background="@drawable/icon_comm_btn_bg" android:layout_width="@dimen/dp_500" android:layout_height="@dimen/dp_70" android:text="@string/complete" android:layout_centerInParent="true" />
+        <Button android:textSize="20.0sp" android:textColor="@color/text_clours_selector" android:id="@id/skip_btn" android:background="@drawable/icon_guide_skip_bg" android:layout_width="@dimen/dp_112" android:layout_height="@dimen/dp_112" android:layout_marginRight="@dimen/dp_70" android:text="@string/skip" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</RelativeLayout>

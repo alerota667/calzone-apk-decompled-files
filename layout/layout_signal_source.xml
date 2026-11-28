@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/hdmi_rl" android:background="@drawable/icon_signal_hdmi_bg" android:layout_width="@dimen/x_240" android:layout_height="@dimen/y_333" android:layout_centerVertical="true" style="@style/focusable">
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/x_30" android:text="@string/hdmi" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/av_rl" android:background="@drawable/icon_signal_av_bg" android:layout_width="@dimen/x_240" android:layout_height="@dimen/y_333" android:layout_marginLeft="@dimen/x_50" android:layout_toRightOf="@id/hdmi_rl" android:layout_centerVertical="true" style="@style/focusable">
+            <TextView android:textSize="20.0sp" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/x_30" android:text="@string/av" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

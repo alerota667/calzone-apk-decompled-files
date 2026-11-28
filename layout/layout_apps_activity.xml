@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_comm_title" />
+    <RelativeLayout android:focusable="false" android:focusableInTouchMode="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/dp_45" android:layout_marginRight="@dimen/dp_45">
+        <RelativeLayout android:id="@id/viewpager_rl" android:background="@drawable/icon_apps_bg" android:layout_width="match_parent" android:layout_height="@dimen/dp_500" android:layout_marginTop="@dimen/dp_120">
+            <android.support.v4.view.ViewPager android:id="@id/viewpager" android:paddingTop="@dimen/dp_6" android:layout_width="match_parent" android:layout_height="@dimen/dp_472" android:layout_marginLeft="@dimen/dp_25" android:layout_marginRight="@dimen/dp_25" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/point_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:layout_below="@id/viewpager_rl" />
+    </RelativeLayout>
+</RelativeLayout>

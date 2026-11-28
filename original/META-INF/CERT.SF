@@ -1,0 +1,748 @@
+Signature-Version: 1.0
+SHA1-Digest-Manifest: /AJIQHvYuqLrsgJzAFzTZR12uXo=
+Created-By: 1.0 (Android)
+
+Name: res/layout/notification_action.xml
+SHA1-Digest: 7X0J7pWFR3vFoQ4vUSpItTFo/F4=
+
+Name: res/drawable-hdpi/dialog_guide_list_select.9.png
+SHA1-Digest: lPSNjWrVRSUDoyIPCH4y0y+pgzY=
+
+Name: res/layout/layout_appfovorites_activity.xml
+SHA1-Digest: u2wor8SsvWOigwTTcxpaGDxL+7U=
+
+Name: res/drawable/icon_app_blue_bg.xml
+SHA1-Digest: T2wzt+EE1xckKf4Tx8qPAstgnqc=
+
+Name: res/anim/left_out.xml
+SHA1-Digest: zFuD6CVSHazXFHR7T44L4Xm44As=
+
+Name: res/drawable-hdpi/youtube_focus.png
+SHA1-Digest: bu/ke2vI4rfIxRMFVgOh1PzzVXM=
+
+Name: res/drawable-hdpi/icon_add_blue_normal.png
+SHA1-Digest: v8KqbkitGs+Mao+p9ty1UhI4rL0=
+
+Name: res/drawable-hdpi/icon_home_add.png
+SHA1-Digest: NYaOtNwx9fW9wEdUi4e+vREXesc=
+
+Name: res/drawable-hdpi/icon_home_sdcard_ser.png
+SHA1-Digest: +Y2/q3SXocz7mKu7sQYWUfLyz9U=
+
+Name: res/anim/right_out.xml
+SHA1-Digest: yCuGCzDyn2fvFLzgvU9IMrOC/ZA=
+
+Name: res/xml-ar/timezones.xml
+SHA1-Digest: KyfbDULT6vDu+ZedNgMIbKFy744=
+
+Name: res/drawable/icon_datetime_bg.xml
+SHA1-Digest: zOHuuxit8nlc+0gp+9frgAlmSn0=
+
+Name: res/drawable/icon_network_bg.xml
+SHA1-Digest: 2wv+7eMPOHKCZhgcUYbJzHYdu5o=
+
+Name: res/drawable-hdpi/icon_add_gray_normal.jpg
+SHA1-Digest: E6s114m8NSjd8GaBdaRyDtduRwo=
+
+Name: res/drawable-hdpi/focus_kodi.png
+SHA1-Digest: JCvDVIEiAr8Ih9HaM4++nh6F6OU=
+
+Name: res/drawable-hdpi/icon_apps_bg.9.png
+SHA1-Digest: SeJ31ZFtPJ/xyGUTo3HCzLFZA8k=
+
+Name: res/xml-da/timezones.xml
+SHA1-Digest: FagyUrPCe8yRyAWixPhRBNQT43k=
+
+Name: res/drawable/notification_bg_low.xml
+SHA1-Digest: S3Ah81EvVqBdDyD/1ewSKD9GhZc=
+
+Name: res/layout/layout_dialog_inputmethod_item.xml
+SHA1-Digest: TLxlZ8jQS7i86eDelfvqHc96sEE=
+
+Name: res/drawable-hdpi/icon_app_gray_select.jpg
+SHA1-Digest: jftaI1+3/ntsNdILV0ux5j+bwQ0=
+
+Name: res/drawable/icon_home_uninstall_bg.xml
+SHA1-Digest: f3qtW5qAASr7qvOTdkJmg1uUq3U=
+
+Name: res/drawable-hdpi/icon_home_wifi04.png
+SHA1-Digest: lvW6wuI8oeg6uzzlIMIihYaVg1E=
+
+Name: res/layout/layout_dialog_timezone_item.xml
+SHA1-Digest: MK+c55C67IIQTdaYZybQ0Mj/JDw=
+
+Name: res/drawable-hdpi/icon_network_default.png
+SHA1-Digest: MUdfREbclit40S2con8Zsl9U1mo=
+
+Name: res/drawable-xhdpi/ic_launcher.png
+SHA1-Digest: cIga++hy5wqjHl9IHSfbg8tqCug=
+
+Name: res/drawable-hdpi/img_browser.png
+SHA1-Digest: 1JZe57o2m9+WVZP0TSHSXg4XIUU=
+
+Name: res/xml-zh-TW/timezones.xml
+SHA1-Digest: QjPxFj1wSO06Z1ux6xqpt2ig+Fk=
+
+Name: res/xml-pl/timezones.xml
+SHA1-Digest: U0uWSp7Y1s10vAz0XWbwAnilSbM=
+
+Name: res/drawable-hdpi/icon_app_blue_select.jpg
+SHA1-Digest: p+9oU/IGEZvgWLZuZkvwI5jSPQA=
+
+Name: res/drawable-hdpi/icon_battery_02.png
+SHA1-Digest: lYcxNw0+a0qyKB0DKxqZLgsi+3k=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA1-Digest: YQ5HRZmVp/Ujo/oFzdfd3y+EE5s=
+
+Name: res/drawable-hdpi/icon_battery_state_02.png
+SHA1-Digest: DpzK80tXZYXXTXiCsVp08K2+NIM=
+
+Name: res/drawable-hdpi/custom_check.png
+SHA1-Digest: AxOcdVL4LDx1k3Ypt9tQxif++PU=
+
+Name: res/layout/layout_timezone_item.xml
+SHA1-Digest: Jh7nLnE7bHcCJ/whyLa7vstxWzM=
+
+Name: resources.arsc
+SHA1-Digest: xQIhZc8ai1eC/NfRvVk2SXCEQkU=
+
+Name: res/drawable-hdpi/icon_yp_sel.png
+SHA1-Digest: 5PY01q+kt9NxPEEhVHWYSaI0SqQ=
+
+Name: res/drawable-hdpi/stat_sys_battery_14.png
+SHA1-Digest: w5d6h1ZljcNOU/svBesfylYLHT0=
+
+Name: res/drawable-hdpi/icon_rkm_add.png
+SHA1-Digest: kE2h5gRB5jnsWpRGh+fTREWLB4Y=
+
+Name: res/layout/layout_home_activity.xml
+SHA1-Digest: nFZonDv/bWrGq63s5h5Ux4Alog8=
+
+Name: res/drawable/icon_home_apps_bg.xml
+SHA1-Digest: uZGjChA4enFqr1O6Hz0muUXZT7w=
+
+Name: AndroidManifest.xml
+SHA1-Digest: Zsg70XdpzuiIEZBoBY+7W21sJBY=
+
+Name: res/drawable/icon_input_bg.xml
+SHA1-Digest: nbrkCb5lyi0F4flQb04f96J0qDc=
+
+Name: res/xml-ru/timezones.xml
+SHA1-Digest: BapX+jM4UGtwQd/1n0H8d5gFXZc=
+
+Name: res/drawable-hdpi/notification_bg_normal.9.png
+SHA1-Digest: JomapGqYDP7G+z+E47Y/UDmoQFY=
+
+Name: res/layout/activity_main_a2.xml
+SHA1-Digest: 7HLlgCUyOaqIN/Y3+f/jODqecN0=
+
+Name: res/layout/layout_appfavorites_gridview_item.xml
+SHA1-Digest: s0ZWKBmuc/Vxo26V5xUe87TeoL0=
+
+Name: res/drawable-mdpi/notification_bg_normal_pressed.9.png
+SHA1-Digest: l/uWF3E3IUc9Uj5u6spY7a5J7mM=
+
+Name: res/drawable/icon_signal_av_bg.xml
+SHA1-Digest: 90rWhCUF3TBf4mlFzvlhUeXKa/w=
+
+Name: res/drawable-xhdpi/notification_bg_normal.9.png
+SHA1-Digest: U3WSpXcKZXIVvdytRu9qDKARy4s=
+
+Name: res/layout/item_app_uninstall.xml
+SHA1-Digest: 4hxXPGQnJRwB/o+ymBcDL8OD2Ys=
+
+Name: res/drawable-hdpi/page_indicator_focused.png
+SHA1-Digest: i9jLdB4jZy3+mj9CgzxAqXfVAKE=
+
+Name: res/layout/layout_guide_activity.xml
+SHA1-Digest: +75nuBWBjGhXzv6unsnVzubai60=
+
+Name: res/drawable-hdpi/icon_network_sel.png
+SHA1-Digest: JrqkBXoqhH0EiI8bcKku1Rcew54=
+
+Name: res/drawable-hdpi/icon_home_select_bg.9.png
+SHA1-Digest: BHJesRd95UhI25IiXWk8T+4MtBA=
+
+Name: res/layout/layout_language_item.xml
+SHA1-Digest: 3/ojxbHBR8g0srZS8A0ayz3XYmM=
+
+Name: res/drawable/icon_home_googleplay_bg.xml
+SHA1-Digest: N/MlVuE3rOk6Ml4Xa3Irz9SYiSs=
+
+Name: res/drawable-hdpi/icon_skip_normal.png
+SHA1-Digest: 5rv2LsyXmmfNvgnuBLOdG0n1eaY=
+
+Name: res/drawable-hdpi/icon_tysettings_default.png
+SHA1-Digest: favAN4DTgVWAKHiqCIbJtzsL2Xo=
+
+Name: res/drawable-mdpi/notify_panel_notification_icon_bg.png
+SHA1-Digest: rtkeaQ8NyR0xJbtc2dcPN0xD2LI=
+
+Name: res/drawable-hdpi/notification_bg_normal_pressed.9.png
+SHA1-Digest: IGKYI/RNC/95CUjN6lxzlqJa5Zo=
+
+Name: res/drawable-hdpi/icon_battery_06.png
+SHA1-Digest: sT2XtSlyaH4WgKTlilR5tCBjGpc=
+
+Name: res/drawable-hdpi/icon_battery_state_10.png
+SHA1-Digest: 8qs+Pt85NUNM8mI8uzME9DDzIR0=
+
+Name: res/drawable-hdpi/icon_battery_10.png
+SHA1-Digest: CZ1qPNgP40K+XG7HjlPYvOPWT7U=
+
+Name: res/layout/notification_template_lines_media.xml
+SHA1-Digest: b/NUEQfAaINvF8AGoDrmtj85nS0=
+
+Name: res/drawable-hdpi/page_indicator_unfocused.png
+SHA1-Digest: yvloGDzYNHRXPFO2ZP+A8uceLoM=
+
+Name: res/drawable/notification_icon_background.xml
+SHA1-Digest: OVp1l5TS799hpVgwudtWYLK0qhs=
+
+Name: res/drawable-hdpi/icon_battery_state_06.png
+SHA1-Digest: NaXtqd7sMWeUeJ5mbqFqRqH+mn8=
+
+Name: res/xml-nl/timezones.xml
+SHA1-Digest: q1GOHNfS6m0q6hAPvqKoXCUfbX4=
+
+Name: res/drawable/notification_bg.xml
+SHA1-Digest: ksXWsHV/+8KhJRd5uzIN4Snx/4U=
+
+Name: res/drawable/icon_guide_skip_bg.xml
+SHA1-Digest: NZaBGED8NygNkg71GglvCVffS+U=
+
+Name: res/drawable-hdpi/icon_add_blue_select.png
+SHA1-Digest: UqoZvNT6MwzyHF+lQqIreTWxVXs=
+
+Name: res/drawable-hdpi/icon_battery_13.png
+SHA1-Digest: sFO8CuFw+hXjNZm8q0Uun+R8ywU=
+
+Name: res/drawable-hdpi/icon_battery_state_03.png
+SHA1-Digest: glUFzWY8Z2gRDJQu6K6T0svPNLE=
+
+Name: res/drawable-hdpi/icon_rkm_datetime.jpg
+SHA1-Digest: KId8VHK7Dvga4OTYYV4TzIRzeQE=
+
+Name: res/drawable/icon_add_gray_bg.xml
+SHA1-Digest: BQzP4S8/yUE5RpuTLRdLaDqxzC0=
+
+Name: res/drawable/icon_home_eshare_bg.xml
+SHA1-Digest: CQe72wD/GzQIwBl6mB8g1t6ZPQo=
+
+Name: res/drawable-hdpi/icon_battery_state_13.png
+SHA1-Digest: JS56RXR2rma1eTYA+DVmGRL5bos=
+
+Name: res/drawable-hdpi/icon_conm_btn_focus.png
+SHA1-Digest: 6llmukAKxwV6o/0g7CZD1mlilU8=
+
+Name: res/drawable-hdpi/icon_input_normal.png
+SHA1-Digest: iugq7pnFTGJ4qK5tq+UR73DXr/g=
+
+Name: res/drawable-hdpi/icon_add_gray_select.jpg
+SHA1-Digest: Gg8WxSKa5XIhl42+lxW5lGA0b7w=
+
+Name: res/drawable-hdpi/icon_battery_07.png
+SHA1-Digest: SWoe/XgLtxCnHdRsuL6+lQqcRWM=
+
+Name: res/raw/apps.json
+SHA1-Digest: 0qpinyo9cARVTi65iz5JL2m1BYo=
+
+Name: res/drawable-hdpi/icon_battery_03.png
+SHA1-Digest: JZ4g0wbKjbtW9n66ikEDhnEeIGY=
+
+Name: res/drawable-hdpi/icon_home_wifidefault.png
+SHA1-Digest: XhUIwThkbX+0+BqubtKPxVB8VSE=
+
+Name: res/drawable-hdpi/icon_home_wifi03.png
+SHA1-Digest: b9pjHavvY0k7WlXkQn0zxblOKLc=
+
+Name: res/drawable/btn_focused_shape.xml
+SHA1-Digest: G/CSKP0gDP1cIx6ZC5H6ZESjOhk=
+
+Name: res/drawable-hdpi/icon_boothoot_default.png
+SHA1-Digest: FZZH/kWPWoVj3KRKO5IGFRAcmXs=
+
+Name: res/drawable/icon_app_gray_bg.xml
+SHA1-Digest: mKFHgYt3jIORE44GWGaYLMkp85Y=
+
+Name: res/drawable-hdpi/icon_home_sdcard_default.png
+SHA1-Digest: dk3XRdBDyVY6foD+XEdXDyWQPLA=
+
+Name: res/drawable-hdpi/icon_datetime_default.png
+SHA1-Digest: BEiqcnwRNHf9UWE4P25ATCe8Glc=
+
+Name: res/drawable-hdpi/icon_home_usb_default.png
+SHA1-Digest: 3qMDr6vvsR8OwQ0evQmvoz06nck=
+
+Name: res/drawable/icon_home_hdmi_bg.xml
+SHA1-Digest: /acQfIUn9FMUiohnsaemN3EUIe0=
+
+Name: res/drawable-hdpi/youtube.png
+SHA1-Digest: EuPN9rqEqGyfviREkkGWuQyRYnY=
+
+Name: res/xml-sr/timezones.xml
+SHA1-Digest: r7mAXYY3bu49qplH9snuX392Z0A=
+
+Name: res/drawable/sel_focus.xml
+SHA1-Digest: twOTi0n6lyeF3pBdEsHByqKcWE4=
+
+Name: res/layout/layout_dialog_item.xml
+SHA1-Digest: DKP7fD3PomG97DD41FnsPYg3YWs=
+
+Name: res/drawable-hdpi/icon_home_usb_ser.png
+SHA1-Digest: l8k1OnabO9i1vbgyO7dYNcdHJkM=
+
+Name: res/xml-es/timezones.xml
+SHA1-Digest: 74oU7yqHt4vteJtLs+OeXPjozX0=
+
+Name: res/drawable-hdpi/avin_focus.png
+SHA1-Digest: rg8CoDn4bV4G2VW0p/mgH/Wdl1c=
+
+Name: res/layout/notification_template_part_time.xml
+SHA1-Digest: 8uMBHBo5tTuV8nQYbL6XJrduPkA=
+
+Name: res/drawable-hdpi/notification_bg_low_pressed.9.png
+SHA1-Digest: mTjPqcgzxXperQWQhMDBaAu3kvE=
+
+Name: res/layout/app_uninstall.xml
+SHA1-Digest: DPPyUJ22Cmog/hJi5/8cQtjb2Bw=
+
+Name: res/drawable/icon_home_video_bg.xml
+SHA1-Digest: Jtl6OuDgdopZ3xEo+kKPF6VsLUU=
+
+Name: res/drawable-hdpi/img_music.png
+SHA1-Digest: gt4dZj3ju6g7TmVZbQdm6SSycsM=
+
+Name: res/drawable-hdpi/icon_home_bluebooth_ser.png
+SHA1-Digest: Gsh0ZQ5lG60+DXlJtONjvNp29V0=
+
+Name: res/drawable-hdpi/img_setting.png
+SHA1-Digest: rSq0rriPhPaPFhcuaRPwx6QvyW4=
+
+Name: res/drawable-hdpi/icon_list_select.9.png
+SHA1-Digest: V4BXBzw1iRKLmhUVal/hugmomb8=
+
+Name: res/drawable-hdpi/img_video.png
+SHA1-Digest: A2Q/3qesyfMU09wJlUyZ90E42PQ=
+
+Name: res/drawable-hdpi/icon_addpp_select.png
+SHA1-Digest: RhwfhfPfezuLqw1H2NqbSypjKe0=
+
+Name: res/layout/notification_media_action.xml
+SHA1-Digest: HM3UzpAj35ojqOkThDfo3DRW+Kg=
+
+Name: res/xml/timezones.xml
+SHA1-Digest: /bx2uChZhjN27U2jSOAUyHgMiGE=
+
+Name: res/xml-ko/timezones.xml
+SHA1-Digest: GTXwTk4jcbrXaWHqmO+JnVmAOVA=
+
+Name: res/drawable-hdpi/icon_settings2_app.png
+SHA1-Digest: PmRoZRNKKZfHONaJcR9CXg/9WPk=
+
+Name: res/drawable/icon_home_youtube_bg.xml
+SHA1-Digest: 7eCj4uCki2tCvgZLpyxEWTAvB3Q=
+
+Name: res/drawable/icon_tysetting_bg.xml
+SHA1-Digest: Q87LFfAiTKVJ2RSUvkiPHYafD4U=
+
+Name: res/drawable-hdpi/dialog_background.9.png
+SHA1-Digest: 9jkldyNZRfzD8PBw1MhDMdPVOzM=
+
+Name: res/drawable-hdpi/icon_home_bluebooth_default.png
+SHA1-Digest: uOMXfK2vCyIA01lG7H2F4di/CTw=
+
+Name: res/drawable-hdpi/img_app.png
+SHA1-Digest: J5VwNAUp2k77X3k1Ua1M7SW8jZc=
+
+Name: res/layout/layout_dot.xml
+SHA1-Digest: loI/VLwsFsuYAlO8exOguHdOa8M=
+
+Name: res/xml-uk/timezones.xml
+SHA1-Digest: fc9ZTBXPc8o5tkxfu6DSoZr/rYc=
+
+Name: res/xml-id/timezones.xml
+SHA1-Digest: oE4Zy3jpsfipg0ZIvpgyJO3MbRk=
+
+Name: res/xml-th/timezones.xml
+SHA1-Digest: nTApvyt67wPibP94au5tvqlB48M=
+
+Name: res/layout/layout_signal_source.xml
+SHA1-Digest: GLbRHT5mx+AqAQLsoFNmSCZgy1o=
+
+Name: res/xml-bg/timezones.xml
+SHA1-Digest: 4C3QuAN8ep6j6qgCMgKRJU5e1eg=
+
+Name: res/xml-ro/timezones.xml
+SHA1-Digest: B+fIy6Ci/2bDLjTFm7w5WhNFWcc=
+
+Name: res/xml-fi/timezones.xml
+SHA1-Digest: 2qpldLlque8KspKCM0jLRsHid4g=
+
+Name: res/xml-iw/timezones.xml
+SHA1-Digest: k6DfTjT5tMQ9YfI6jC4v0ZBS8wI=
+
+Name: res/xml-lt/timezones.xml
+SHA1-Digest: 2FHqaS20Ai53r3tfpRA9QHHIUeA=
+
+Name: res/drawable-hdpi/icon_input_focus.png
+SHA1-Digest: W55otkZRezvrwOFyPl2cQPpAcHU=
+
+Name: res/drawable-hdpi/icon_battery_state_07.png
+SHA1-Digest: vLKNje8093rknyNkedkGQZef6Lc=
+
+Name: res/xml-hr/timezones.xml
+SHA1-Digest: NlySYXsP4GwU0fVh5DqN677FziE=
+
+Name: res/drawable-mdpi/notification_bg_low_pressed.9.png
+SHA1-Digest: Wuy9QDWCSs/Z6upL2IXMJ+XhW+8=
+
+Name: res/drawable/btn_bg.xml
+SHA1-Digest: dLDIcv25OuZFxTSNtAm8oZA9Xmg=
+
+Name: res/drawable/icon_home_browser_bg.xml
+SHA1-Digest: i4ibVdW5uaebNioMOlKNT0M4ILI=
+
+Name: res/layout/notification_template_media.xml
+SHA1-Digest: t2UZB4YtuSbxgdbxw95ijYUwuzI=
+
+Name: res/drawable-hdpi/icon_app_blue_normal.jpg
+SHA1-Digest: pCN2GU0XbXo3U44sedJ0FCU8yQg=
+
+Name: res/drawable/icon_signal_hdmi_bg.xml
+SHA1-Digest: IMB50VzgDFb+DhcFkIIheZASPKw=
+
+Name: res/drawable-hdpi/focus_local.png
+SHA1-Digest: 5ixB0fi2sitSp2d3SEpiHT7vWKE=
+
+Name: res/xml-sl/timezones.xml
+SHA1-Digest: Q6dF5Rb3nkQR8l4MF78P18qLGqc=
+
+Name: res/layout/notification_template_icon_group.xml
+SHA1-Digest: POAi11jkfxIgaM70GZyC3yQT3lk=
+
+Name: res/drawable-hdpi/icon_battery_state_12.png
+SHA1-Digest: vwHcUNK0n+IOl6r84eAk9Ge73Qc=
+
+Name: res/drawable/icon_guide_input_bg.xml
+SHA1-Digest: RpDRYbgo/FNP8/W6gwIeR6p0iIo=
+
+Name: res/drawable-hdpi/img_local.png
+SHA1-Digest: UxZHuEtqE/khixUpt2fen3Jf3B4=
+
+Name: res/color/text_clours_selector.xml
+SHA1-Digest: nVcCnMf6dfokMkCAQzaGbTWk8h0=
+
+Name: res/drawable-hdpi/icon_battery_04.png
+SHA1-Digest: bu8t4hbGGZLOluDnI3jabXDYpf0=
+
+Name: res/drawable-hdpi/icon_battery_12.png
+SHA1-Digest: 67yyF8ohvSH7o7RvyQ48/W/zr7Q=
+
+Name: res/drawable/icon_bluebooth_bg.xml
+SHA1-Digest: 7LikAORfTmybwC/3O0AJflD76sc=
+
+Name: res/xml-cs/timezones.xml
+SHA1-Digest: HCv4WS78FN29dAI3VQcZVN81/NI=
+
+Name: res/drawable/icon_add_blue_bg.xml
+SHA1-Digest: pkxjnz3KYKQN87wkDy0dU/HHTh4=
+
+Name: res/drawable-hdpi/icon_battery_state_04.png
+SHA1-Digest: sAsTUc1C0gMBatL9ftF3v5BLMlM=
+
+Name: res/drawable-hdpi/icon_settings_app.png
+SHA1-Digest: VwG1N5f7ygrpo9EPl5MJ1X9WKnw=
+
+Name: res/xml-lv/timezones.xml
+SHA1-Digest: r5hd2oANRHNryCwMvBMSXTierUg=
+
+Name: res/drawable-hdpi/icon_battery_08.png
+SHA1-Digest: XbBhYMSNLN51fcnadriBaCC+ZI0=
+
+Name: res/layout/layout_home_app_item.xml
+SHA1-Digest: Zxt6JqR8BUCvljEYAyxFb6T/FWM=
+
+Name: res/drawable-hdpi/icon_yp_default.png
+SHA1-Digest: WDL43uaVisFu1cjqUK9WqQW4Jo4=
+
+Name: res/xml-rm/timezones.xml
+SHA1-Digest: 4p/qokFPGWo7Z6MVfPfvAkZn4DI=
+
+Name: res/layout/notification_template_big_media_narrow_custom.xml
+SHA1-Digest: 3E6Ju9XH1RoPp5Y8ehrfDcMBmuo=
+
+Name: res/layout/layout_inputmethod_item.xml
+SHA1-Digest: yZZh4ICKlBP9/89+VJLT3FNwex8=
+
+Name: res/layout/layout_item.xml
+SHA1-Digest: wgR7zwKqQRZM5F4Ue9uaWf66Wf8=
+
+Name: res/drawable-hdpi/icon_skip_focus.png
+SHA1-Digest: DWB1R28LfRu70cjMv+DecAPCxj4=
+
+Name: res/drawable-hdpi/img_youtube.png
+SHA1-Digest: 2aJ+e2BVMgAV7tlOPwwDLEbIT/U=
+
+Name: res/anim/right_in.xml
+SHA1-Digest: Xgx3OlpKA6R2j6xVQ8ISeI7HMIE=
+
+Name: res/xml-sv/timezones.xml
+SHA1-Digest: cAZcNfbYWz2PwMXnAKqBTxrYTr8=
+
+Name: res/drawable-hdpi/icon_battery_state_08.png
+SHA1-Digest: OEa700JI/5xCfF+EQtL52NCaYLk=
+
+Name: res/drawable-hdpi/icon_conm_btn_normal.png
+SHA1-Digest: JboLM5a5Q6j8RCwtG1JVIdqyYcg=
+
+Name: res/xml-hu/timezones.xml
+SHA1-Digest: mqMBIwtVs9tFInE+yjSiR2RWYjI=
+
+Name: res/xml-pt/timezones.xml
+SHA1-Digest: etMT1ArUahbDOZDNP/4iJ4WyipA=
+
+Name: res/drawable-hdpi/img_store.png
+SHA1-Digest: UOogcL74lSfMYv/Y+H8a+ygQ7JQ=
+
+Name: res/drawable-hdpi/icon_home_ethernet_default.png
+SHA1-Digest: hzMfb6+byyKrndZq3raClz0w+E0=
+
+Name: res/drawable-hdpi/focus_video.png
+SHA1-Digest: pk7vMVBObb24sLYjArEuKhiNH6U=
+
+Name: res/xml-tl/timezones.xml
+SHA1-Digest: Y6IzX4qaaubGrSnomJEQrRF+U7s=
+
+Name: res/drawable-hdpi/icon_home_wifi02.png
+SHA1-Digest: HHm3nkMTtIXvnkrq29GCmdnuXpI=
+
+Name: res/layout/notification_template_big_media_custom.xml
+SHA1-Digest: SeMs6OKctvBWISwpPjtOSolLCuw=
+
+Name: res/drawable-xhdpi/notification_bg_low_pressed.9.png
+SHA1-Digest: XiQULH3Q/SJuuV8jDtLCeYiUiWE=
+
+Name: res/drawable-hdpi/focus_app.png
+SHA1-Digest: JIsjCMauLaGqV1AWQWo11ESiykY=
+
+Name: res/xml-it/timezones.xml
+SHA1-Digest: 42tqiF0P8c7Oc4c6+D2GX8FDfG8=
+
+Name: res/drawable/icon_home_settings_bg.xml
+SHA1-Digest: hRczS+9rntVcKnyqFfH6K3zRYtc=
+
+Name: res/drawable-hdpi/img_folder.png
+SHA1-Digest: RHNrfvA5mKd5FaNP0RT+paFlc4Q=
+
+Name: res/drawable-mdpi/notification_bg_normal.9.png
+SHA1-Digest: zpZe3+6biOykFgAP8MRLIk9fZ98=
+
+Name: res/drawable-hdpi/focus_browser.png
+SHA1-Digest: h5mNwc8QOxXJZO0SKSLv481BziA=
+
+Name: res/drawable-hdpi/icon_app_gray_normal.jpg
+SHA1-Digest: XcsCs3cBYHOtzV2XVXh1HpqNbmo=
+
+Name: res/drawable/icon_comm_btn_bg.xml
+SHA1-Digest: 806eLA4UY2deMS2cGFDblPLAY1o=
+
+Name: res/drawable-xhdpi/notification_bg_normal_pressed.9.png
+SHA1-Digest: Q+rZFoc64tdjaX69h//eNSa27wM=
+
+Name: res/drawable-hdpi/focus_setting.png
+SHA1-Digest: 6FvOxx5veBOWLliJzgfkWVAQyns=
+
+Name: res/drawable-hdpi/focus_youtube.png
+SHA1-Digest: f8+J5oDokWDqg0xeQFHl66uJ0E4=
+
+Name: res/xml-he/timezones.xml
+SHA1-Digest: /lyvi9W4HUIs1TfYL+GftpkjyjA=
+
+Name: res/layout/notification_media_cancel_action.xml
+SHA1-Digest: 4OsAdG02j0r6G1rIdP7rivhSsEc=
+
+Name: res/drawable-hdpi/icon_datetime_sel.png
+SHA1-Digest: 79fuBWjLmeSnByGLBYPCGutB9PU=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA1-Digest: 1CvHLTMwdVrcoFTntnht3tsPM/s=
+
+Name: res/drawable-hdpi/icon_battery_05.png
+SHA1-Digest: yqERcikWnPRk7Axz0pLtotTgPH4=
+
+Name: res/layout/notification_template_custom_big.xml
+SHA1-Digest: sNn/lLz+fBEH3yDG9hqUBHQu61k=
+
+Name: res/drawable-hdpi/avin.png
+SHA1-Digest: MKm3tb0egNdprZ3/UDiaFefTnSQ=
+
+Name: res/drawable-hdpi/icon_battery_state_11.png
+SHA1-Digest: 6gu8Gzs2J6mt8q6TRph7fBipt9s=
+
+Name: res/xml-zh/timezones.xml
+SHA1-Digest: ZAfiCUzk+74NhXaIqO0lcT1s3rI=
+
+Name: res/xml-fr/timezones.xml
+SHA1-Digest: l21/E/ESceB3QfkPWVaX5V+P1Fs=
+
+Name: res/xml-nb/timezones.xml
+SHA1-Digest: DJEPw0L9X8D+0fB+SMzLYn0qcD0=
+
+Name: res/drawable-hdpi/notification_bg_low_normal.9.png
+SHA1-Digest: dD8EyYwlxK9glhScrzXCNHwa3eY=
+
+Name: res/layout/layout_comm_title.xml
+SHA1-Digest: vUgGtA796S/i52LLo2xynzQXl+8=
+
+Name: res/drawable-hdpi/focus_folder.png
+SHA1-Digest: TaYCuhF95W3F8qQTbuqR5I96flw=
+
+Name: res/layout/layout_myapps_item.xml
+SHA1-Digest: YnPMzjBKuN74PZTO/RKjQnfHnQA=
+
+Name: res/drawable-xxhdpi/ic_launcher.png
+SHA1-Digest: KKqaLh/DVvFp+v1KoaDw7xETvrI=
+
+Name: res/layout/notification_template_big_media.xml
+SHA1-Digest: 6r9SVkZYS3Bs5cqVYxy6FJrjYfI=
+
+Name: res/drawable/notification_action_background.xml
+SHA1-Digest: GAIJwmHNHb/n79hhibpdMB5nDww=
+
+Name: res/drawable-hdpi/icon_home_ethernet_ser.png
+SHA1-Digest: i1XTZ0SOzqIQmh4V1zXhtZwE52c=
+
+Name: res/drawable/icon_home_select.xml
+SHA1-Digest: M4kH3o0KFm/sKyn5v0Xk9ztYbrE=
+
+Name: res/layout/layout_apps_activity.xml
+SHA1-Digest: Yh2qZju+9ILs6VxFIuQgnAWiwUw=
+
+Name: res/layout/layout_dialog_language_item.xml
+SHA1-Digest: yUAVV8t4bqAnz9UmFlNS1LxwLoc=
+
+Name: res/drawable-hdpi/icon_battery_state_01.png
+SHA1-Digest: hFBDsk5ddwps9atPZlf4AXdiCUY=
+
+Name: res/drawable/icon_home_file_bg.xml
+SHA1-Digest: sFOaP/idYU9fwWCJusZsB5Iune0=
+
+Name: res/drawable-mdpi/ic_launcher.png
+SHA1-Digest: VY7kOF8E3rn8EUTvQC/DcBEN6kQ=
+
+Name: res/drawable-xhdpi/notification_bg_low_normal.9.png
+SHA1-Digest: 4gSIT5eeh0iZQ5gu8Otu0jybOXM=
+
+Name: res/drawable-hdpi/focus_music.png
+SHA1-Digest: w1kaGDBFCva872Hn/yJY5+lUmVk=
+
+Name: res/drawable-xhdpi/notify_panel_notification_icon_bg.png
+SHA1-Digest: UqaBonaZPP2HIWWmsxLXpUPr1Q8=
+
+Name: res/xml-tr/timezones.xml
+SHA1-Digest: POixSUjczymwaHw4qnp9oSygPbg=
+
+Name: res/drawable-hdpi/icon_input_default.png
+SHA1-Digest: 61Dj5U2cUYwtTk/GR1L+TX0RGoo=
+
+Name: res/drawable-hdpi/icon_battery_09.png
+SHA1-Digest: fHmWokvEUB3a/vYialQdw7VYya0=
+
+Name: res/layout/notification_template_media_custom.xml
+SHA1-Digest: Un0TLpdXEHvYjhwskPENYqzVXkQ=
+
+Name: res/drawable-hdpi/icon_battery_01.png
+SHA1-Digest: Qup1eYiBgitPKeYMbeQ8K8tgDus=
+
+Name: res/xml-de/timezones.xml
+SHA1-Digest: lSYswEm0GGU5kLALSSiQ2cOVwpM=
+
+Name: res/drawable-hdpi/icon_home_wifi01.png
+SHA1-Digest: F9MJZaYhfVVlsduswgC6eYR5WPo=
+
+Name: res/drawable-mdpi/notification_bg_low_normal.9.png
+SHA1-Digest: YRe/O6P2HLizfZ2n8e7+p6R3x34=
+
+Name: res/xml-in/timezones.xml
+SHA1-Digest: a0t3V7HzujQk5Py7+asvipD7Avo=
+
+Name: res/drawable-hdpi/icon_battery_state_09.png
+SHA1-Digest: I5RF+TSCpaK/ABRjvV9ie1AY/D8=
+
+Name: res/drawable-hdpi/icon_bit_logo.png
+SHA1-Digest: u0en2nrOblf6xKggYxe9DBsdcUg=
+
+Name: res/xml-fa/timezones.xml
+SHA1-Digest: NnTc6Mit0AD8UsimmBUnwvJfsfo=
+
+Name: res/drawable-hdpi/hdmiin_focus.png
+SHA1-Digest: N+DfROLE7oDryXgKm5tn7KtEO98=
+
+Name: res/xml-ca/timezones.xml
+SHA1-Digest: at70wrmnAXN0JtbIkQlBHeRBLD4=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA1-Digest: QDmEMBHWGCJenCbmnrcPz95WOWs=
+
+Name: res/drawable-hdpi/icon_input_sel.png
+SHA1-Digest: iaDU7CY/06IZp/DkWbZkR05VvE8=
+
+Name: res/drawable-hdpi/icon_launcher.jpg
+SHA1-Digest: /gaxtCWFidLGPl10FCKBn9xej7A=
+
+Name: res/drawable-hdpi/focus_store.png
+SHA1-Digest: fVRsv979C3jd5XIMTKKQfuNvhwA=
+
+Name: res/drawable-hdpi/hdmiin.png
+SHA1-Digest: y0qr5py3vK0Cslx1tsmELZ716Lo=
+
+Name: res/drawable-hdpi/notify_panel_notification_icon_bg.png
+SHA1-Digest: YTEKChltbai/HJwWaoSB8oXHx5w=
+
+Name: res/xml-vi/timezones.xml
+SHA1-Digest: NkY11O3wIwSsbN+p7u091NEBpo4=
+
+Name: res/drawable-hdpi/icon_battery_11.png
+SHA1-Digest: dW/OimnYWlWGkCr8cutnGdcU8xE=
+
+Name: res/layout/notification_action_tombstone.xml
+SHA1-Digest: UAw14XWW4hwUk7VIJneRi5dxiH0=
+
+Name: res/xml-sk/timezones.xml
+SHA1-Digest: 8lMsoV5UJNEGXPA9z8ZlAqu1UcU=
+
+Name: res/drawable-hdpi/img_kodi.png
+SHA1-Digest: dt7Xg39MoQaNSH1bR+/+Ov5Fxe8=
+
+Name: res/anim/left_in.xml
+SHA1-Digest: qiG8sc1SJCvaVbjW+aLljjPhKMU=
+
+Name: res/drawable-hdpi/icon_battery_state_05.png
+SHA1-Digest: mUvKWgenTKhWmc3jeWFeTkDmMBo=
+
+Name: res/drawable-hdpi/icon_tysettings_sel.png
+SHA1-Digest: 4dBWNT3OLaayYesrlpKDswx3Gew=
+
+Name: res/drawable-hdpi/icon_boothoot_sel.png
+SHA1-Digest: I4x1diQk1w+p7iNJ0bJikikoYY4=
+
+Name: res/drawable-mdpi/item_focus.9.png
+SHA1-Digest: bs30nSoURMXzGxBDa3FTFcrtpDs=
+
+Name: res/xml-ja/timezones.xml
+SHA1-Digest: SBgQ6VdbTBuhA9hD2LOWvXzCLds=
+
+Name: res/xml-el/timezones.xml
+SHA1-Digest: GJmuFUc0fwxEAQpJeuZHqKddxOw=
+
+Name: res/layout/notification_template_big_media_narrow.xml
+SHA1-Digest: koc6z7prTDnnIsnxLtgICKHNY5w=
+
+Name: classes.dex
+SHA1-Digest: 5pF0YcSeOjbhVpwGsizu1qGSCUk=
+
+Name: res/drawable/btn_default_shape.xml
+SHA1-Digest: Lfx7+Z5IdGv3Jzr3gBdlUTMmP24=
+

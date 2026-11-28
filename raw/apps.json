@@ -1,0 +1,10 @@
+{
+"apps": [
+{
+"packageName": "com.netflix.mediaclient"
+},
+{
+"packageName": "in.startv.hotstar;"
+}
+]
+}

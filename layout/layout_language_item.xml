@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dp_10" android:layout_centerInParent="true">
+        <TextView android:textSize="@dimen/dp_25" android:textColor="@color/white" android:gravity="left|center" android:id="@id/language_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_20" />
+    </LinearLayout>
+</RelativeLayout>
